@@ -1,6 +1,7 @@
 #include <chrono>
 #include <print>
 #include <random>
+#include <numbers>
 
 #include "multi_thread.hpp"
 #include "single_thread.hpp"
@@ -36,5 +37,5 @@ int main(int argc, char** argv) {
     }
     auto elapsed = chrono::high_resolution_clock::now() - start;
 
-    std::println("pi: {}, elapsed: {}", pi, chrono::duration_cast<chrono::milliseconds>(elapsed));
+    std::println("pi: {}, error: {}, elapsed: {}", pi, std::abs(pi - std::numbers::pi), chrono::duration_cast<chrono::milliseconds>(elapsed));
 }
