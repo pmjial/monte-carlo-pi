@@ -1,0 +1,14 @@
+{
+  "name": "monte_carlo_pi_devcontainer",
+  "build": {
+    "context": "..",
+    "dockerfile": "../docker/Dockerfile"
+  },
+  "runArgs": [
+    "--name",
+    "monte_carlo_pi_devcontainer"
+  ],
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "vscode"
+}
